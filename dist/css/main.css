@@ -1,0 +1,523 @@
+@font-face {
+  font-family: Karia;
+  src: url("./Karla-VariableFont_wght.ttf");
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: #3e52a3;
+}
+
+form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: none;
+      -ms-flex-align: none;
+          align-items: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 15px;
+}
+
+form .name-div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row wrap;
+          flex-flow: row wrap;
+  gap: 10px;
+}
+
+form .name-div > * {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  min-width: 250px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+form .name-div > * > label {
+  text-transform: capitalize;
+}
+
+form .name-div > * > input {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  border: 1px solid #87a3a6;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+
+form .name-div > * > input:hover {
+  cursor: pointer;
+}
+
+form .name-div > * > input:focus-within {
+  outline: none;
+  border: 2px solid #0c7d69;
+}
+
+form .name-div > * > .error-message {
+  font-size: .875rem;
+  color: #d73c3c;
+}
+
+form .email-div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+form .email-div > input {
+  width: 100%;
+  font-size: 18px;
+  border: 1px solid #87a3a6;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+
+form .email-div > input:hover {
+  cursor: pointer;
+}
+
+form .email-div > input:focus-within {
+  outline: none;
+  border: 2px solid #0c7d69;
+}
+
+form .email-div .error-message {
+  font-size: .875rem;
+  color: #d73c3c;
+}
+
+form .query-div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+form .query-div > .query-type {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row wrap;
+          flex-flow: row wrap;
+  gap: 10px;
+}
+
+form .query-div > .query-type > * {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  min-width: 250px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row;
+          flex-flow: row;
+  gap: 0px;
+  font-size: 18px;
+  padding: 15px;
+  position: relative;
+}
+
+form .query-div > .query-type > * > input {
+  margin-left: 5px;
+  z-index: 1;
+  border: 2px solid white;
+  -webkit-box-shadow: 0 0 0 1px #87a3a6;
+          box-shadow: 0 0 0 1px #87a3a6;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+  background-color: #fff;
+  -webkit-transition: all ease-in 0.2s;
+  transition: all ease-in 0.2s;
+}
+
+form .query-div > .query-type > * > input:checked, form .query-div > .query-type > * > input:focus {
+  outline: none;
+  -webkit-box-shadow: 0 0 0 1px #0c7d69;
+          box-shadow: 0 0 0 1px #0c7d69;
+  background-color: #0c7d69;
+}
+
+form .query-div > .query-type > * > input:hover {
+  cursor: pointer;
+}
+
+form .query-div > .query-type > * > input:checked + label {
+  background: #dff1e7;
+  border: 1px solid #0c7d69;
+}
+
+form .query-div > .query-type > * > label {
+  color: #2b4246;
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  padding: 10px;
+  width: 100%;
+  padding-left: 50px;
+  border: 1px solid #87a3a6;
+  border-radius: 5px;
+}
+
+form .query-div > .query-type > * > label:hover {
+  cursor: pointer;
+}
+
+form .query-div .error-message {
+  font-size: .875rem;
+  color: #d73c3c;
+}
+
+form .message-div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+form .message-div > textarea {
+  font-size: 16px;
+  line-height: 1.5;
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  border: 1px solid #87a3a6;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+
+form .message-div > textarea:hover {
+  cursor: pointer;
+}
+
+form .message-div > textarea:focus-within {
+  outline: none;
+  border: 2px solid #0c7d69;
+}
+
+form .message-div .error-message {
+  font-size: .875rem;
+  color: #d73c3c;
+}
+
+form .consent-div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  -webkit-box-align: none;
+      -ms-flex-align: none;
+          align-items: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+form .consent-div > ._consent {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row;
+          flex-flow: row;
+  gap: 15px;
+}
+
+form .consent-div > ._consent > input {
+  outline: none;
+  accent-color: #0c7d69;
+}
+
+form .consent-div .error-message {
+  font-size: .875rem;
+  color: #d73c3c;
+}
+
+form a {
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 15px;
+  background-color: #0c7d69;
+  border-radius: 5px;
+  outline: none;
+}
+
+form a:hover {
+  cursor: pointer;
+  opacity: .8;
+}
+
+form a:active {
+  opacity: .7;
+  outline: none;
+}
+
+.success-message {
+  position: absolute;
+  top: 30px;
+  -ms-flex-item-align: center;
+      align-self: center;
+  background: #2b4246;
+  color: white;
+  padding: 25px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+  border-radius: 15px;
+  display: none;
+}
+
+.success-message.show {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-animation: show .7s ease-in-out 0s 1 normal both;
+          animation: show .7s ease-in-out 0s 1 normal both;
+}
+
+.success-message > .heading {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row;
+          flex-flow: row;
+  gap: 10px;
+}
+
+.success-message p {
+  color: #87a3a6;
+}
+
+@-webkit-keyframes show {
+  0% {
+    margin-top: -400px;
+  }
+  50% {
+    margin-top: -200px;
+  }
+  75% {
+    margin-top: -100px;
+    opacity: .2;
+  }
+  85% {
+    margin-top: -70px;
+    opacity: .5;
+  }
+  90% {
+    margin-top: -50px;
+    opacity: .7;
+  }
+  100% {
+    margin-top: 30px;
+  }
+}
+
+@keyframes show {
+  0% {
+    margin-top: -400px;
+  }
+  50% {
+    margin-top: -200px;
+  }
+  75% {
+    margin-top: -100px;
+    opacity: .2;
+  }
+  85% {
+    margin-top: -70px;
+    opacity: .5;
+  }
+  90% {
+    margin-top: -50px;
+    opacity: .7;
+  }
+  100% {
+    margin-top: 30px;
+  }
+}
+
+* {
+  font-family: 'Karia';
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+body {
+  background: #dff1e7;
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 30px;
+}
+
+body main {
+  padding: 40px;
+  border-radius: 20px;
+  background: white;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: none;
+      -ms-flex-align: none;
+          align-items: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 20px;
+}
+
+body h2 {
+  color: #2b4246;
+  font-size: 1.5em;
+}
+
+body h2.turn-to-link:hover {
+  cursor: pointer;
+  color: #2b4246;
+}
+
+body label {
+  color: #2b4246;
+  font-size: .9em;
+}
+/*# sourceMappingURL=main.css.map */

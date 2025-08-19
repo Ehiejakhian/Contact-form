@@ -1,0 +1,164 @@
+
+form {
+  @include display-flex(space-between, none, column, 15px);
+  
+
+  .name-div {
+    @include display-flex(space-between, start, row wrap, 10px);
+
+    >* {
+      flex: 1;
+      min-width: 250px;
+      @include display-flex(start,start, column, 10px);
+
+      >label {
+        text-transform: capitalize;
+      }
+      >input {
+        width: 100%;
+        padding: 10px;
+        @include general-inpuut-styles;
+      }
+
+      >.error-message {
+        font-size: .875rem;
+        color: $Red;
+      }
+    }
+  }
+
+  .email-div {
+    @include display-flex(space-between, start, column, 10px);
+
+    >input {
+      width: 100%;
+      @include general-inpuut-styles;
+    }
+    .error-message {
+      font-size: .875rem;
+      color: $Red;
+    }
+  }
+
+  .query-div {
+    @include display-flex(space-between, start, column, 10px);
+
+    >.query-type {
+      width: 100%;
+      @include display-flex(start,start, row wrap, 10px);
+      
+      >* {
+        flex: 1;
+        min-width: 250px;
+        @include display-flex(start, center, row, 0px);
+        font-size: $font-inputs;
+        padding: 15px;
+        position: relative;
+
+        //&:focus-within {}
+
+        >input {
+          margin-left: 5px;
+          z-index: 1;
+          border:2px solid white;
+          box-shadow:0 0 0 1px $Grey-500-medium;
+          appearance:none;
+          border-radius:50%;
+          width:12px;
+          height:12px;
+          background-color:#fff;
+          transition:all ease-in 0.2s;
+          &:checked, &:focus {
+            outline: none;
+            box-shadow:0 0 0 1px $Green-600-medium;
+            background-color: $Green-600-medium;
+          }
+
+          &:hover {
+            cursor: pointer;
+          }
+
+          &:checked + label {
+            background: $Green-200-lighter;
+            border: 1px solid $Green-600-medium;
+          }
+        }
+        >label {
+          color: $Grey-900-darker;
+          &:hover {
+            cursor: pointer;
+          }
+          position: absolute;
+          left: 0;
+          top: 0;
+          bottom: 0;
+          padding: 10px;
+          width: 100%;
+          padding-left: 50px;
+          border: 1px solid $Grey-500-medium;
+          border-radius: 5px;
+        }
+      }
+    }
+    .error-message {
+      font-size: .875rem;
+      color: $Red;
+    }
+  }
+
+  .message-div {
+    @include display-flex(space-between, start, column, 10px);
+
+    >textarea {
+      font-size: 16px;
+      line-height: 1.5;
+      width: 100%;
+      padding: 10px;
+      @include general-inpuut-styles;
+    }
+    .error-message {
+      font-size: .875rem;
+      color: $Red;
+    }
+  }
+
+  .consent-div {
+    @include display-flex(start, none, column, 10px);
+
+    >._consent {
+      @include display-flex(start, center, row, 15px);
+
+      >input {
+        outline: none;
+        accent-color: $Green-600-medium;
+      }
+    }
+    .error-message {
+      font-size: .875rem;
+      color: $Red;
+    }
+  }
+
+
+  a {
+    text-align: center;
+    text-decoration: none;
+    color: $White;
+    border: none;
+    font-size: $Font-size-labels;
+    font-weight: bold;
+    padding: 15px;
+    background-color: $Green-600-medium;
+    border-radius: 5px;
+    outline: none;
+
+    &:hover {
+      cursor: pointer;
+      opacity: .8;
+    }
+    &:active {
+      opacity: .7;
+      outline: none;
+    }
+  }
+}

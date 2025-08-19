@@ -1,0 +1,32 @@
+
+.success-message {
+  position: absolute;
+  top: 30px;
+  align-self: center;
+  background: $Grey-900-darker;
+  color: $White;
+  padding: 25px;
+  @include display-flex(space-between, start, column, 10px);
+  border-radius: 15px;
+  display: none;
+  
+  &.show {
+    display: flex;
+    animation: show .7s ease-in-out 0s 1 normal both;
+  }
+  >.heading {
+    @include display-flex(start, center, row, 10px);
+  }
+  p {
+    color:$Grey-500-medium;
+  }
+}
+
+@keyframes show {
+  0% {margin-top: -400px;}
+  50% {margin-top: -200px;}
+  75% {margin-top: -100px; opacity: .2;}
+  85% {margin-top: -70px; opacity: .5;}
+  90% {margin-top: -50px; opacity: .7;}
+  100% {margin-top: 30px;}
+}

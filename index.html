@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Contact form</title>
+  <link rel="stylesheet" href="./dist/css/main.css">
+</head>
+
+<body>
+  <main>
+    <h2>Contact Us</h2>
+    <form>
+      <div class="name-div">
+        <div class="first-name">
+          <label>First Name <span>*</span></label>
+          <input type="text" placeholder="John" id="first-name">
+          <p class="error-message" id="first-name-error">
+            
+          </p>
+        </div>
+
+        <div class="last-name">
+          <label>last Name <span>*</span></label>
+          <input type="text" placeholder="Appleseed" id="last-name">
+          <p class="error-message" id="last-name-error">
+            
+          </p>
+        </div>
+      </div>
+
+      <div class="email-div">
+        <label>Email Address <span>*</span></label>
+        <input type="text" placeholder="email@example.com" id="email">
+        <div class="error-message">
+          <p id="email-error1"></p>
+          <p id="email-error2"></p>
+        </div>
+      </div>
+
+      <div class="query-div">
+        <label>Query Type <span>*</span></label>
+        <div class="query-type">
+          <div class="radio-button">
+            <input type="radio" name="radio" id="general-enquiry">
+            <label for="general-enquiry">General Enquiry</label>
+          </div>
+
+          <div class="radio-button">
+            <input type="radio" name="radio" id="support-request">
+            <label for="support-request">Support Request</label>
+          </div>
+        </div>
+        <p class="error-message" id="query-error"></p>
+      </div>
+
+      <div class="message-div">
+        <label>Message <span>*</span></label>
+        <textarea rows="3" cols="60" placeholder="Hello, I wold love to if you are able to build Shopify e-commerce sites. We're starting a business and we're going to use Shopify. But it would be great to work with an agency who specializes in working with it" id="message"></textarea>
+        <p class="error-message" id="message-error">
+        </p>
+      </div>
+
+      <div class="consent-div">
+        <div class="_consent">
+          <input type="checkbox" id="consent">
+          <label for="consent">I consent to being contacted by the team <span>*</span></label>
+        </div>
+        <p class="error-message" id="consent-error"></p>
+      </div>
+
+      <a href="#" onclick="checkInputs()">Submit</a>
+    </form>
+
+    <div class="success-message">
+      <div class="heading">
+        <img src="../assets/images/icon-success-check.svg">
+        <h3>Message Sent!</h3>
+      </div>
+      <p>Thanks for completing the form. We'll be in touch soon!</p>
+    </div>
+  </main>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://wa.me/+2348142340182?text=Hello%20Ehi%20.%20I%20checked%20your%20contact%20form%20solution!">Ehi Ejakhian</a>.
+  </footer>
+  <script src="./dist/js/main.js"></script>
+</body>
+</html>
